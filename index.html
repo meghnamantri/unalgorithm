@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UnAlgorithm — Let the Feed Forget You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="cursor-glow"></div>
+<div id="toast"></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="u-mark">U</span><span>UNALGORITHM</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#feed">My Feed</a>
+    <a href="#lab">Insights</a>
+    <a href="#pricing">Plans</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="connect-btn" id="connectAppsBtn"><span class="link-icon">＋</span> CONNECT APPS <b id="connectedCount">0/2</b></button>
+    <button class="nav-btn" data-scroll="#feed">OPEN MY FEED <span>↗</span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero creative-section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="ping"></span> DIGITAL WELLBEING / EXPERIMENT 01</div>
+    <h1>The feed<br>shouldn't<br><i>know you.</i></h1>
+    <p class="hero-lede">UnAlgorithm learns what makes your passive feed irresistible — then quietly makes it worse at predicting you.</p>
+    <div class="hero-actions">
+      <button class="lime-btn" data-scroll="#demo">RUN THE DEMO <span>→</span></button>
+      <button class="line-btn" data-scroll="#how">SEE THE MECHANISM</button>
+    </div>
+    <div class="hero-meta">
+      <span>ANDROID FIRST</span><span>NO ADS</span><span>SEARCH UNTOUCHED</span>
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="hero-note note-one"><span>01</span><b>YOUR TASTE</b><small>Learned from 3,841 signals</small></div>
+    <div class="hero-note note-two"><span>02</span><b>THE DRIFT</b><small>Recommendation precision ↓</small></div>
+    <div class="radar">
+      <div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div>
+      <div class="radar-cross x"></div><div class="radar-cross y"></div>
+      <div class="radar-sweep"></div>
+      <div class="radar-center"><span>U</span></div>
+      <div class="signal s1"></div><div class="signal s2"></div><div class="signal s3"></div><div class="signal s4"></div>
+      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+    </div>
+    <div class="floating-readout">
+      <span class="readout-label">LIVE FEED MATCH</span>
+      <strong id="heroMatch">59%</strong>
+      <div class="readout-bar"><i id="heroMatchBar"></i></div>
+      <small>down from 100% baseline</small>
+    </div>
+  </div>
+</section>
+
+<section class="marquee"><div class="marquee-track">
+  <span>BLOCK LESS</span><b>✳</b><span>DRIFT MORE</span><b>✳</b><span>SEARCH STILL WORKS</span><b>✳</b><span>THE FEED FORGETS</span><b>✳</b>
+  <span>BLOCK LESS</span><b>✳</b><span>DRIFT MORE</span><b>✳</b><span>SEARCH STILL WORKS</span><b>✳</b><span>THE FEED FORGETS</span>
+</div></section>
+
+
+<section class="connected-strip creative-section" id="connections">
+  <div class="section-id">YOUR CONNECTIONS</div>
+  <div class="connection-shell">
+    <div>
+      <h2>Bring your feeds<br><span>into UnAlgorithm.</span></h2>
+      <p>Connect the short-form apps you actually use. UnAlgorithm only changes the passive recommendation layer; search and direct access stay untouched.</p>
+    </div>
+    <div class="connection-cards" id="connectionCards"></div>
+    <button class="connect-large" id="connectAppsBtn2">＋ CONNECT ANOTHER APP</button>
+  </div>
+</section>
+
+<section class="manifesto creative-section" id="how">
+  <div class="section-id">01 — COUNTER-ALGORITHM</div>
+  <div class="manifesto-copy">
+    <h2>Most wellbeing apps<br><em>fight access.</em></h2>
+    <div class="manifesto-right">
+      <div class="big-word">WE<br>FIGHT<br><span>PRECISION.</span></div>
+      <p>Your feed is optimized to become a better prediction of you. UnAlgorithm does the opposite. It lets the app stay open, keeps direct intent intact, and breaks the accuracy of the passive recommendation layer.</p>
+      <div class="mini-stat-row"><div><strong>3–4</strong><small>days to learn</small></div><div><strong>14</strong><small>day drift cycle</small></div><div><strong>0</strong><small>blocked apps</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="mechanism creative-section">
+  <div class="section-id">02 — HOW IT WORKS</div>
+  <div class="mechanism-grid">
+    <article class="mech-card observe">
+      <div class="num">01</div>
+      <div class="mech-top">OBSERVE <span>◎</span></div>
+      <h3>Learn your<br>patterns.</h3>
+      <p>Watch time, skips, repeated topics and return behavior become a lightweight taste map.</p>
+      <div class="signal-lines"><i></i><i></i><i></i><i></i><i></i></div>
+    </article>
+    <article class="mech-card profile">
+      <div class="num">02</div>
+      <div class="mech-top">PROFILE <span>◌</span></div>
+      <h3>Find your<br>gravity.</h3>
+      <p>Some topics pull harder than others. The system measures that pull without needing to know your identity.</p>
+      <div class="gravity-map"><b style="--x:69%;--y:29%">TECH</b><b style="--x:35%;--y:66%">DESIGN</b><b style="--x:77%;--y:72%">CODE</b><b style="--x:20%;--y:30%">LIFE</b><span class="gravity-core"></span></div>
+    </article>
+    <article class="mech-card drift">
+      <div class="num">03</div>
+      <div class="mech-top">DRIFT <span>↝</span></div>
+      <h3>Make the<br>match worse.</h3>
+      <p>High-match recommendations are increasingly skipped. The passive feed slowly loses its grip.</p>
+      <div class="drift-lines"><i></i><i></i><i></i><i></i></div>
+    </article>
+  </div>
+</section>
+
+<section class="demo creative-section" id="feed">
+  <div class="section-id">03 — CONTROL ROOM</div>
+  <div class="demo-heading">
+    <div><h2>Watch the<br><em>feed drift.</em></h2><p>This is simulated product data, but the interaction is live.</p></div>
+    <div class="platform-toggle">
+      <button class="platform active" data-platform="YouTube Shorts">YT SHORTS</button>
+      <button class="platform" data-platform="Instagram Reels">IG REELS</button>
+      <button class="platform" data-platform="Facebook Reels">FB REELS</button>
+    </div>
+  </div>
+  <div class="control-room">
+    <div class="feed-panel">
+      <div class="panel-top"><span><i class="green-dot"></i> <span id="simPlatform">YOUTUBE SHORTS</span></span><span>SIMULATION / ONLINE</span></div>
+      <div class="feed-stack" id="feedStack"></div>
+      <div class="precision-control">
+        <div><span>PASSIVE FEED PRECISION</span><strong id="precisionValue">59%</strong></div>
+        <input id="precision" type="range" min="15" max="100" value="59">
+        <div class="range-labels"><span>DRIFT</span><span>ACCURATE</span></div>
+      </div>
+    </div>
+    <div class="control-side">
+      <div class="side-title">SYSTEM LOG</div>
+      <div class="event-log" id="eventLog"></div>
+      <div class="intervention-card">
+        <span>INTERVENTION</span>
+        <strong id="intervention">42%</strong>
+        <small>current drift strength</small>
+        <div class="intervention-bar"><i id="interventionBar"></i></div>
+      </div>
+      <div class="side-note">
+        <span>DIRECT ACCESS</span>
+        <b>UNCHANGED</b>
+        <p>Search, saved content, direct links and accounts remain available.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lab creative-section" id="lab">
+  <div class="section-id">04 — YOUR ATTENTION LAB</div>
+  <div class="lab-top">
+    <div><h2>Your week,<br><span>without the fog.</span></h2><p>Fake demo data modeled around a 14-day user journey.</p></div>
+    <button class="dark-btn" id="simulateWeek">SIMULATE 7 MORE DAYS ↗</button>
+  </div>
+  <div class="lab-grid">
+    <div class="lab-chart dark-card">
+      <div class="dark-head"><span>RECOMMENDATION ACCURACY</span><b id="chartValue">59%</b></div>
+      <div class="big-chart">
+        <svg viewBox="0 0 900 300" preserveAspectRatio="none">
+          <defs><linearGradient id="chartFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7e968" stop-opacity=".18"/><stop offset="1" stop-color="#b7e968" stop-opacity="0"/></linearGradient></defs>
+          <path id="areaPath" fill="url(#chartFade)"></path><path id="linePath" fill="none" stroke="#b7e968" stroke-width="3.5" stroke-linecap="round"></path>
+          <circle id="chartDot" r="5" fill="#b7e968"></circle>
+        </svg>
+      </div>
+      <div class="chart-bottom"><span>DAY 1</span><span>DAY 7</span><span>DAY 14</span></div>
+    </div>
+    <div class="lab-number coral"><span>TIME SAVED</span><strong id="timeSaved">2h 14m</strong><small>this week vs. baseline</small><div class="tiny-grid"><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="lab-number green"><span>DRIFT SCORE</span><strong id="driftScore">42%</strong><small>distance from your original profile</small><div class="circle-score"><span id="circleScore">42</span></div></div>
+    <div class="taste-map dark-card">
+      <div class="dark-head"><span>TASTE MAP / LIVE</span><b>7 SIGNALS</b></div>
+      <div class="taste-list" id="tasteList"></div>
+    </div>
+  </div>
+</section>
+
+<section class="compare creative-section">
+  <div class="section-id">05 — THE SHIFT</div>
+  <div class="compare-grid">
+    <div><h2>Not another<br><em>blocker.</em></h2><p>Different mechanism. Different habit loop. Your access stays intact.</p></div>
+    <div class="compare-table">
+      <div class="comp-row header"><span></span><b>BLOCKERS</b><b>FILTERS</b><b class="ua">UNALGORITHM</b></div>
+      <div class="comp-row"><span>Blocks access</span><b>●</b><b>△</b><b class="ua">—</b></div>
+      <div class="comp-row"><span>Changes recommendations</span><b>—</b><b>△</b><b class="ua">●</b></div>
+      <div class="comp-row"><span>Search untouched</span><b>●</b><b>●</b><b class="ua">●</b></div>
+      <div class="comp-row"><span>Targets feed precision</span><b>—</b><b>—</b><b class="ua">●</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing creative-section" id="pricing">
+  <div class="section-id">06 — ACCESS</div>
+  <div class="pricing-grid">
+    <div class="price-copy"><h2>Two apps<br><em>free.</em></h2><p>Try the counter-algorithm on the feeds you use most. Upgrade when you want every supported platform and deeper control.</p><div class="price-note">NO ADS. NO ATTENTION-SELLING BUSINESS MODEL.</div></div>
+    <div class="price-cards">
+      <article class="price-card">
+        <span>FREE</span><strong>₹0</strong><small>/ forever</small>
+        <ul><li>Connect up to 2 apps</li><li>Basic drift meter</li><li>7-day history</li><li>Standard drift controls</li></ul>
+        <button class="line-btn wide" id="freePlanBtn">CURRENT PLAN</button>
+      </article>
+      <article class="price-card featured">
+        <div class="featured-tag">FULL CONTROL</div><span>PRO</span><strong>₹100</strong><small>/ month</small>
+        <ul><li>Connect all supported apps</li><li>Adjustable drift speed</li><li>Full attention analytics</li><li>Weekly reports</li><li>Priority intervention controls</li></ul>
+        <button class="lime-btn wide" id="upgradeBtn">UPGRADE TO PRO <span>→</span></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="close creative-section">
+  <div class="close-mark">U</div>
+  <div class="close-copy"><div class="section-id">07 — THE POINT</div><h2>What if the feed<br><i>stopped knowing you?</i></h2><p>Not deleted. Not blocked. Just less perfect.</p><button class="lime-btn" data-scroll="#demo">REPLAY THE EXPERIMENT <span>↗</span></button></div>
+  <div class="close-side"><span>UNALGORITHM</span><span>ANDROID / MVP</span><span>DEMO DATA ONLY</span></div>
+</section>
+</main>
+
+<footer><span>UNALGORITHM — PRODUCT PROTOTYPE</span><span>© 2026</span></footer>
+
+<div class="modal-backdrop" id="appModal">
+  <div class="app-modal">
+    <button class="modal-close" id="closeModal">×</button>
+    <div class="modal-kicker">CONNECT YOUR FEEDS</div>
+    <h2>Choose what<br>you want to <em>drift.</em></h2>
+    <p class="modal-copy">This demo simulates the connection flow. In the real Android app, the next step would request the required system permissions and confirm the connected app.</p>
+    <div class="app-options" id="appOptions"></div>
+    <div class="modal-footer">
+      <span id="planHint">Free plan: 2 connected apps</span>
+      <button class="lime-btn" id="confirmConnections">CONNECT SELECTED <span>→</span></button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
